@@ -1,5 +1,10 @@
 # Tea Kettle RCS
 
+## 1.4
+* Scaled back Isp values (for scale, LH2 at 1120, reduced to 920).
+* Added built-in resource converter "Kettle" (ThermalPower producer). Requires Sterling Systems.
+* Attached heatsink upgrade system from Sterling Systems. ThermalPower storage improves with tech unlocks.
+
 ## 1.3.1
 * Added Carbon Monoxide and Nitrogen options for parity with Rational Resources Nuclear Family. Thanks to user DareMightyThingsJPL.
 
